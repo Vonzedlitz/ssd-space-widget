@@ -16,7 +16,7 @@ rm -rf "$BUILD" && mkdir -p "$BUILD"/{compiled,classes,dex,gen}
 "$BT/aapt2" link -o "$BUILD/base.apk" -I "$PLATFORM" \
     --manifest AndroidManifest.xml "$BUILD/res.zip" \
     --java "$BUILD/gen" \
-    --min-sdk-version 26 --target-sdk-version 34 --version-code 3 --version-name 1.2
+    --min-sdk-version 26 --target-sdk-version 34 --version-code 4 --version-name 1.3
 
 # 2. Compile Java (release 11 bytecode; d8-friendly)
 javac -source 17 -target 17 -classpath "$PLATFORM" -d "$BUILD/classes" \

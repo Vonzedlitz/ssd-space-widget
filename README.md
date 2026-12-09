@@ -4,7 +4,7 @@ A minimal Android home-screen widget that shows how much storage is free on your
 phone. No permissions, no internet, no ads — it just reads `StatFs` and draws it.
 
 - White text and bar on a dark translucent backdrop (readable on any wallpaper)
-- Bar turns **red when less than 10% of storage is free**
+- Bar turns **red when less than 20% of storage is free**
 - Refreshes every 30 minutes (Android's minimum for background widget updates)
   and instantly on tap
 - Requires Android 8.0+ (min SDK 26)

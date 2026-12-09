@@ -39,8 +39,8 @@ public class StorageWidget extends AppWidgetProvider {
         long free = stat.getAvailableBytes();
         long usedPct = total > 0 ? (total - free) * 100 / total : 0;
 
-        // Red bar variant when less than 10% of storage is free
-        int layout = total > 0 && free * 10 < total
+        // Red bar variant when less than 20% of storage is free
+        int layout = total > 0 && free * 5 < total
                 ? R.layout.widget_red : R.layout.widget;
 
         for (int id : ids) {
